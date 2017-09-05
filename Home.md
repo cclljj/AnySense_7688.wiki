@@ -2,7 +2,7 @@
 
 ### 1. Indoor Air Quality Monitoring
 
-* Hardware: [Wiring detail](https://github.com/cclljj/AnySense_7688/blob/master/doc/AnySense_7688-G3-S8-THL.pdf)
+* Hardware: [[Wiring detail](https://github.com/cclljj/AnySense_7688/blob/master/doc/AnySense_7688-G3-S8-THL.pdf)]
   * Plantower PMS3003
     * http://www.plantower.com/en/content/?107.html
     * http://www.ebay.com/itm/Digital-Universal-Particle-Concentration-Laser-Sensor-PMS3003-PM1-0-PM2-5-PM10-/371944686698
